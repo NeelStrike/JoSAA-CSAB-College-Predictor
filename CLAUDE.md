@@ -1,18 +1,19 @@
-# josaa_csab-college-predictor — Project Context
+# JoSAA-CSAB-College-Predictor — ICM Folder System
+
+This project uses **Interpretable Context Methodology (ICM)** — "folders over agents."
+GitHub: NeelStrike/JoSAA-CSAB-College-Predictor
+
+## Layer Map
+
+| Layer | Location | Purpose |
+|---|---|---|
+| **L1 — Identity** | `rules/identity.md` | AI role, constraints, tech stack |
+| **L2 — Domain Knowledge** | `knowledge/` | Architecture, data sources |
+| **L3 — Workflow Patterns** | `workflows/` | Dev, build & release |
 
 ## Domain
-JoSAA/CSAB college predictor app. Built as an AI Studio / Gemini app (Node.js + Vite).
+JoSAA/CSAB college predictor — rank-based college estimator for OPEN seat type. AI Studio app.
 
-## Tech
-- Node.js, npm
-- Gemini API (`GEMINI_API_KEY` in `.env.local`)
-- Vite dev server: `npm run dev`
-
-## Data
-- Cutoff data in `~/workspace/data/`
-- Uses JoSAA R1-R6, CSAB R1-R3
-
-## Key facts
-- This is a web app, not a CLI tool
-- College prediction based on rank + category
-- Built from AI Studio: https://ai.studio/apps/ac4c6120-078f-4428-9b78-c6755bbf05bb
+## Key Rules
+- **Verify cutoff values from local CSVs** (`~/workspace/data/`) before answering
+- Changes need local test before deploy
